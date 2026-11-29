@@ -8,7 +8,7 @@ suwesh@github:~$ neofetch
 | '--------------------' |        Packages: Fortran, Bash, Python, CUDA, OpenMP, BLAS, Profilers...
  '----------------------'         Theme: AI • High-Performance Computing • Computer Architecture
      _|   |_                      Architecture: x86_64 • Multicore • Parallel Computing
-suwesh@github:~$ whoami
+suwesh@github:~$ cat about.txt
 I’m a Computer Science engineer building AI and computing systems, developing CPU/GPU computational kernels, and
 investigating performance through profiling and benchmarking. My expertise spans Machine Learning, Deep Learning,
 distributed and heterogeneous computing, with hands-on experience working with Hugging Face open- source models,
