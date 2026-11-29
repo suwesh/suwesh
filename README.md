@@ -5,7 +5,7 @@ suwesh@github:~$ neofetch
 | |                    | |        Icon: Systems, Kernels & Performance Engineer
 | |       >_           | |        Kernel: Computing Systems • Computational Kernels • Performance Engineering
 | |                    | |        Uptime: 23 years
-| '--------------------' |        Packages: Fortran, Bash, Python, CUDA, OpenMP, BLAS...
+| '--------------------' |        Packages: Fortran, Bash, Python, CUDA, OpenMP, BLAS, Profilers...
  '----------------------'         Theme: AI • High-Performance Computing • Computer Architecture
      _|   |_                      Architecture: x86_64 • Multicore • Parallel Computing
 suwesh@github:~$ whoami
