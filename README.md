@@ -2,12 +2,12 @@
 suwesh@github:~$ neofetch
  .----------------------.         suwesh@github
 | .--------------------. |        -------------
-| |                    | |        Role: Systems, Kernels & Performance Engineer
-| |       >_           | |        Focus: AI and Computing Systems
-| |                    | |        Compute: CPU • GPU • Distributed
-| '--------------------' |        Interests: ML • DL • HPC
- '----------------------'
-     _|   |_
+| |                    | |        Icon: Systems, Kernels & Performance Engineer
+| |       >_           | |        Kernel: Computing Systems • Computational Kernels • Performance Engineering
+| |                    | |        Uptime: 23 years
+| '--------------------' |        Packages: Fortran, Bash, Python, CUDA, OpenMP, BLAS...
+ '----------------------'         Theme: AI • High-Performance Computing • Computer Architecture
+     _|   |_                      Architecture: x86_64 • Multicore • Parallel Computing
 suwesh@github:~$ whoami
 I’m a Computer Science engineer building AI and computing systems, developing CPU/GPU computational kernels,
 and investigating performance through profiling and benchmarking. My expertise spans Machine Learning, Deep
